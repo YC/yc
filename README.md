@@ -4,8 +4,9 @@ I'm a software engineer based in Melbourne, Australia.
 
 #### Personal Coding Activity (past 7 days)
 ```
-Rust        ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  74.88%
-Text        ▓▓▓▓▓▓                          16.00%
-Typescript  ▓▓                               6.28%
-other       ▓                                2.84%
+Rust        ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  81.33%
+Text        ▓▓                               6.29%
+TOML        ▓                                5.05%
+other       ▓                                3.83%
+Typescript  ▓                                3.50%
 ```
