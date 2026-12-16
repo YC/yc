@@ -4,9 +4,9 @@ I'm a software engineer based in Melbourne, Australia.
 
 #### Personal Coding Activity (past 7 days)
 ```
-C        ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  44.86%
-Unknown  ▓▓▓▓▓▓▓▓▓▓▓                     17.60%
-Text     ▓▓▓▓▓▓▓▓▓▓                      15.95%
-Bash     ▓▓▓▓▓▓▓▓▓                       14.91%
-other    ▓▓▓▓                             6.68%
+C        ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  48.23%
+Text     ▓▓▓▓▓▓▓▓▓▓                      17.15%
+Bash     ▓▓▓▓▓▓▓▓▓                       16.03%
+Unknown  ▓▓▓▓▓▓▓                         11.40%
+other    ▓▓▓▓                             7.18%
 ```
