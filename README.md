@@ -4,11 +4,13 @@ I'm a software engineer based in Melbourne, Australia.
 
 #### Personal Coding Activity (past 7 days)
 ```
-YAML       ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  45.78%
-Caddyfile  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓               26.86%
-Text       ▓▓▓▓                             7.61%
-Bash       ▓▓▓▓                             6.94%
-PHP        ▓▓▓                              5.21%
-other      ▓▓                               4.34%
-Docker     ▓▓                               3.25%
+YAML        ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  39.20%
+Caddyfile   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓              24.24%
+Rust        ▓▓▓▓▓▓                           8.64%
+Text        ▓▓▓▓                             6.52%
+Bash        ▓▓▓▓                             6.19%
+other       ▓▓▓                              4.83%
+PHP         ▓▓▓                              4.46%
+Typescript  ▓▓                               3.13%
+Docker      ▓▓                               2.79%
 ```
