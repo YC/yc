@@ -4,8 +4,8 @@ I'm a software engineer based in Melbourne, Australia.
 
 #### Personal Coding Activity (past 7 days)
 ```
-YAML        ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  37.39%
-Caddyfile   ▓▓▓▓▓▓▓▓▓▓▓▓                    16.03%
+YAML        ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  37.38%
+Caddyfile   ▓▓▓▓▓▓▓▓▓▓▓▓                    16.02%
 Unknown     ▓▓▓▓▓▓                           8.41%
 Bash        ▓▓▓▓▓                            7.11%
 Rust        ▓▓▓▓                             6.02%
