@@ -4,20 +4,20 @@ I'm a software engineer based in Melbourne, Australia.
 
 #### Personal Coding Activity (past 7 days)
 ```
-YAML          ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  31.63%
-Caddyfile     ▓▓▓▓▓▓▓▓▓▓▓▓▓                   14.04%
-Typescript    ▓▓▓▓▓▓▓▓▓▓                      11.20%
-Unknown       ▓▓▓▓▓▓▓                          7.70%
-Bash          ▓▓▓▓▓▓                           6.83%
-Rust          ▓▓▓▓▓                            5.28%
-Text          ▓▓▓▓                             4.54%
-Docker        ▓▓▓                              4.09%
-Pawn          ▓▓                               2.96%
-PHP           ▓▓                               2.73%
-Cfengine3     ▓                                2.02%
-other         ▓                                1.70%
-Python        ▓                                1.66%
+YAML          ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  31.43%
+Caddyfile     ▓▓▓▓▓▓▓▓▓▓▓▓▓                   13.95%
+Typescript    ▓▓▓▓▓▓▓▓▓▓▓                     12.16%
+Unknown       ▓▓▓▓▓▓▓                          7.65%
+Bash          ▓▓▓▓▓▓                           6.78%
+Rust          ▓▓▓▓▓                            5.25%
+Text          ▓▓▓▓                             4.51%
+Docker        ▓▓▓                              4.06%
+Pawn          ▓▓                               2.94%
+PHP           ▓▓                               2.71%
+Cfengine3     ▓                                2.00%
+other         ▓                                1.69%
 Ruby          ▓                                1.27%
-Gemfile.lock  ▓                                1.20%
-Markdown      ▓                                1.17%
+Python        ▓                                1.23%
+Gemfile.lock  ▓                                1.19%
+Markdown      ▓                                1.16%
 ```
