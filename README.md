@@ -4,8 +4,8 @@ I'm a software engineer based in Melbourne, Australia.
 
 #### Personal Coding Activity (past 7 days)
 ```
-Typescript  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  55.31%
-Unknown     ▓▓▓▓▓▓▓▓▓▓▓▓▓                   24.86%
-other       ▓▓▓▓▓▓▓                         13.39%
-Python      ▓▓▓                              6.44%
+Typescript  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  58.97%
+Unknown     ▓▓▓▓▓▓▓▓▓▓▓▓▓                   26.50%
+other       ▓▓▓                              7.66%
+Python      ▓▓▓                              6.87%
 ```
